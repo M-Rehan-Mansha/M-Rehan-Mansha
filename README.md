@@ -23,24 +23,6 @@ I build and improve online stores, from product research and store design to con
 
 **[Portfolio website](https://rehanmansha.online)**: built with HTML, CSS and JavaScript. [Code](https://github.com/M-Rehan-Mansha/Portfolio)
 
-**[DIGISERV](https://github.com/M-Rehan-Mansha/digiserv-website)**: digital agency website built with React, TypeScript, Vite, Tailwind CSS and Node.js.
-
-**[Darna Home](https://github.com/M-Rehan-Mansha/darna-home-website)**: website for my own home and lifestyle brand.
-
-<details>
-<summary><b>More projects</b></summary>
-<br>
-
-| Project | About |
-|---|---|
-| [Darna on Shopify](https://github.com/M-Rehan-Mansha/darna-on-shopify) | Shopify version of the Darna store |
-| [Shopify Theme](https://github.com/M-Rehan-Mansha/shopify-theme) | Shopify theme development |
-| [3D-STORE](https://github.com/M-Rehan-Mansha/3D-STORE) | Online store project |
-| [DROP-X](https://github.com/M-Rehan-Mansha/DROP-X) | Dropshipping project |
-| [ADS-](https://github.com/M-Rehan-Mansha/ADS-) | Digital advertising project |
-
-</details>
-
 ## Tools
 
 **E-commerce:** Shopify, Liquid, WooCommerce, AutoDS, CJdropshipping, Meta Ads, TikTok Ads
