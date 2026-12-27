@@ -2,7 +2,7 @@
 
 ### E-commerce & Shopify Specialist
 
-I build and improve online stores, from product research and store design to conversion and paid ads. About two years of hands-on work through my own stores and client projects.
+I build and improve online stores, from product research and store design to conversion and paid ads. Almost three years of hands-on work through my own stores and client projects.
 
 **[Portfolio](https://rehanmansha.online)** · **[LinkedIn](https://www.linkedin.com/in/muhammad-rehan-mansha-967202338/)** · **[WhatsApp](https://wa.me/923402821631)** · **[Email](mailto:rehanmanshallc@gmail.com)**
 
